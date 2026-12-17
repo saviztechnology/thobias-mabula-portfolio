@@ -38,14 +38,12 @@ Thobias John Mabula
 
 Full-Stack Software Developer
 
-## Screenshots
+## System Screenshots
 
-### KLICL CAMS Dashboard
+### 1. KLICL CAMS Dashboard – Screenshot 1
 
 ![KLICL CAMS Dashboard](CAMS%20screenshot%202.png)
 
-## Screenshots
-
-### KLICL CAMS Dashboard
+### 2. KLICL CAMS Dashboard – Screenshot 2
 
 ![KLICL CAMS Dashboard](CAMS%20screenshot%203.png)
