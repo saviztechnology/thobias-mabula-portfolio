@@ -28,16 +28,6 @@ The system aims to improve asset accountability, operational visibility, record 
 
 Ongoing development.
 
-## Screenshots
-
-Project interface screenshots will be added here.
-
-## Developer
-
-Thobias John Mabula
-
-Full-Stack Software Developer
-
 ## System Screenshots
 
 ### 1. KLICL CAMS Dashboard – Screenshot 1
@@ -47,3 +37,9 @@ Full-Stack Software Developer
 ### 2. KLICL CAMS Dashboard – Screenshot 2
 
 ![KLICL CAMS Dashboard](CAMS%20screenshot%203.png)
+
+## Developer
+
+**Thobias John Mabula**
+
+Full-Stack Software Developer
