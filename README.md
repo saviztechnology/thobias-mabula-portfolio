@@ -37,3 +37,7 @@ Project interface screenshots will be added here.
 Thobias John Mabula
 
 Full-Stack Software Developer
+
+### KLICL CAMS Dashboard
+
+![KLICL CAMS Dashboard](screenshots/dashboard.png)
