@@ -48,4 +48,4 @@ Full-Stack Software Developer
 
 ### KLICL CAMS Dashboard
 
-![KLICL CAMS Dashboard](CAMS%20screenshot2%202.png)
+![KLICL CAMS Dashboard](CAMS%20screenshot%203.png)
